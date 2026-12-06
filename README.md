@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains the experimental code used in a research paper **“IoT-Based Driver Monitoring and Safety Assistance System.”** . The proposed classification approach combines visual features extracted using ResNet-18 with facial geometric features, including the Eye Aspect Ratio (EAR) and Mouth Aspect Ratio (MAR). A custom FastKAN-style classification head distinguishes between two driver states: **alert** and **drowsy**.
+This repository contains the experimental code used in a research paper **“IoT-Based Driver Monitoring and Safety Assistance System”** . The proposed classification approach combines visual features extracted using ResNet-18 with facial geometric features, including the Eye Aspect Ratio (EAR) and Mouth Aspect Ratio (MAR). A custom FastKAN-style classification head distinguishes between two driver states: **alert** and **drowsy**.
 
 ## Experimental Configurations
 
