@@ -2,13 +2,20 @@
 
 ## Overview
 
-This repository contains the experimental code used in a research paper **“IoT-Based Driver Monitoring and Safety Assistance System”** . The proposed classification approach combines visual features extracted using ResNet-18 with facial geometric features, including the Eye Aspect Ratio (EAR) and Mouth Aspect Ratio (MAR). A custom FastKAN-style classification head distinguishes between two driver states: **alert** and **drowsy**.
+This repository contains the experimental image-classification code associated with the research paper **“IoT-Based Driver Monitoring and Safety Assistance System.”**
 
-## Experimental Configurations
+The study investigates a hybrid visual–geometric approach to binary driver drowsiness classification. ImageNet-pretrained ResNet-18 backbones extract visual features from eye and mouth regions. These features are combined with facial landmark-based measurements, including the Eye Aspect Ratio (EAR) and Mouth Aspect Ratio (MAR), and classified using a custom FastKAN-style neural network.
 
-- **Eye only:** Eye and eyebrow images combined with nine eye-related geometric features.
-- **Mouth only:** Mouth images combined with five mouth-related geometric features.
-- **Eye + Mouth:** Feature-level fusion of both streams.
+Two implementations are provided: the initial ungated feature-concatenation model and an enhanced adaptive gated feature-fusion model. Both support the following output classes:
+- Alert (0)
+- Drowsy (1)
+
+## Repository Contents
+
+| Notebook | Description |
+| --- | --- |
+| [ResNet18-KAN.ipynb](ResNet18-KAN.ipynb) | Initial ResNet-18 + FastKAN implementation using direct feature concatenation, without an adaptive gate. |
+| [Adaptive_Gated_Feature_Fusion.ipynb](Adaptive_Gated_Feature_Fusion.ipynb) | Enhanced ResNet-18 + FastKAN implementation with adaptive stream weighting, auxiliary supervision, improved preprocessing and multi-seed probability averaging. |
 
 ## Dataset
 
